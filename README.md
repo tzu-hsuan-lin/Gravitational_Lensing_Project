@@ -7,6 +7,7 @@ This project uses Python and uv for dependency management.
 ## Requirements
 
 Python
+
 uv
 
 ## Installation
@@ -14,11 +15,13 @@ uv
 Clone the repository and enter the project directory:
 
 git clone https://github.com/tzu-hsuan-lin/Gravitational_Lensing_Project.git
+
 cd Gravitational_Lensing_Project
 
 Create a virtual environment and install the required dependencies:
 
 uv venv
+
 uv pip install -r requirements.txt
 
 ## Run the application
