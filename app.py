@@ -233,6 +233,7 @@ with right:
         [
             "Point Mass",
             "Multiple Point Masses",
+	    "SIS",
         ],
         key="lens_kind",
     )
